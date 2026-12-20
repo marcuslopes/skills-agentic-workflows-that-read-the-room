@@ -15,6 +15,7 @@ network:
   allowed:
     - github.blog
     - github.com
+    - awesome-copilot.github.com
 tools:
   edit: true
   web-fetch: {}
@@ -29,10 +30,11 @@ safe-outputs:
 
 # Update GitHub Info
 
-Read `notes/mona-notes.md` and the current `site/content/github-info.md` first. Use the web-fetch tool to read both:
+Read `notes/mona-notes.md` and the current `site/content/github-info.md` first. Use the web-fetch tool to read each of these sources:
 
 - https://github.blog/latest/
 - https://github.blog/changelog/
+- https://awesome-copilot.github.com/workflows/
 
 Identify only recent, relevant items that add practical value for developers and fit the site's editorial angle. Verify every proposed detail against its official source and include a direct source link in the page. Keep the page concise, preserve useful existing information, and do not invent facts or make unsupported claims.
 
