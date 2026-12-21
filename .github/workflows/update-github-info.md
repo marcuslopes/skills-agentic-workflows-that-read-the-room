@@ -2,7 +2,6 @@
 name: update-github-info
 description: Keep the GitHub Info page current with practical, sourced updates from the GitHub Blog and Changelog.
 intent: Keep the GitHub Info page practically useful and accurate for developers through timely, source-backed updates.
-model: fusion
 on:
   schedule: daily
   workflow_dispatch:
